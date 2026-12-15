@@ -2,6 +2,17 @@
 
 A web application for tracking Article 19-A Driver Qualification Record compliance: driver rosters, the nine tracked compliance forms (MCSA-5876, DS-703, DS-704, License Expiration, DS-870, DS-872, DS-873, DS-875, DS-875Y), and expiration status at a glance.
 
+## Project overview
+
+RoadReady Compliance is an independent business software project focused on turning driver qualification records and spreadsheet-based compliance tracking into a centralized workflow. It demonstrates requirements analysis, multi-tenant application design, data import, REST APIs and deadline reporting.
+
+**Business problem:** teams need to identify missing or expiring driver records without manually reviewing multiple spreadsheets.
+
+**Engineering approach:** structured driver and form records, tenant-specific databases, Excel import and merge logic, and status calculations for upcoming deadlines.
+
+**Scope:** this is a software portfolio project, not a claim of regulatory certification or independently audited security. Use synthetic data for demonstrations; never publish driver records or credentials.
+
+
 ## Tech Stack
 
 - **Framework:** Next.js 16 (App Router, TypeScript)
